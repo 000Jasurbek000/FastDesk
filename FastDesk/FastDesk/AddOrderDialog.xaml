@@ -1,0 +1,79 @@
+﻿<Window x:Class="FastDesk.AddOrderDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Buyurtma qo‘shish"
+        Width="360" Height="300"
+        MinHeight="300"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Background="#0B1220">
+
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <!-- BO‘SH JOY -->
+            <RowDefinition Height="Auto"/>
+            <!-- TUGMALAR -->
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Ma’lumotlarni kiriting"
+                   FontSize="16"
+                   FontWeight="Bold"
+                   Foreground="#EAF0FF"/>
+
+        <StackPanel Grid.Row="1" Margin="0,12,0,0">
+            <TextBlock Text="Telefon raqam" Foreground="#AFC0FF"/>
+            <TextBox x:Name="PhoneBox"
+                     IsReadOnly="True"
+                     Margin="0,6,0,0"
+                     Height="40"
+                     Padding="12,8"
+                     Background="#101A33"
+                     Foreground="#EAF0FF"
+                     BorderBrush="#22345F"
+                     BorderThickness="1"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Margin="0,12,0,0">
+            <TextBlock Text="Kod" Foreground="#AFC0FF"/>
+            <TextBox x:Name="CodeBox"
+                     Margin="0,6,0,0"
+                     Height="40"
+                     Padding="12,8"
+                     Background="#101A33"
+                     Foreground="#EAF0FF"
+                     BorderBrush="#22345F"
+                     BorderThickness="1"/>
+        </StackPanel>
+
+        <!-- TUGMALAR DOIM PASTDA -->
+        <StackPanel Grid.Row="4"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Bottom"
+                    Margin="0,14,0,0">
+
+            <Button Content="Bekor"
+                    Width="90"
+                    Height="38"
+                    Margin="0,0,10,0"
+                    Background="#162449"
+                    Foreground="#D7E0FF"
+                    BorderThickness="0"
+                    Cursor="Hand"
+                    Click="Cancel_Click"/>
+
+            <Button Content="Qo‘shish"
+                    Width="90"
+                    Height="38"
+                    Background="#7C5CFF"
+                    Foreground="#071026"
+                    BorderThickness="0"
+                    Cursor="Hand"
+                    Click="Ok_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,121 @@
+﻿<UserControl x:Class="FastDesk.Views.TermsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="#0B1220">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- ASOSIY SHARTLAR -->
+        <Border CornerRadius="18"
+                Background="#0F1833"
+                BorderBrush="#1C2A52"
+                BorderThickness="1"
+                Padding="18">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <StackPanel>
+
+                    <TextBlock Text="Foydalanish shartlari"
+                               FontSize="16"
+                               FontWeight="SemiBold"
+                               Foreground="#EAF0FF"/>
+
+                    <TextBlock Margin="0,10,0,0"
+                               Foreground="#7F93D6"
+                               TextWrapping="Wrap"
+                               Text="FastDesk’dan foydalanish orqali quyidagi shartlarga rozilik bildirasiz. Iltimos, diqqat bilan o‘qing." />
+
+                    <TextBlock Margin="0,14,0,6"
+                               FontWeight="SemiBold"
+                               Foreground="#EAF0FF"
+                               Text="1) Tizim maqsadi"/>
+
+                    <TextBlock Foreground="#AFC0FF"
+                               TextWrapping="Wrap"
+                               Text="FastDesk — kafe va fastfood muassasalari uchun buyurtmalarni avtomatlashtirish, navbatni boshqarish hamda mijozlar bilan tezkor aloqa qilishni soddalashtirishga mo‘ljallangan tizim. Tizim buyurtmalar holatini kuzatish, mijozga xabar yuborish, operator/kassir ishini tezlashtirish va xizmat sifatini oshirish uchun ishlatiladi." />
+
+                    <TextBlock Margin="0,14,0,6"
+                               FontWeight="SemiBold"
+                               Foreground="#EAF0FF"
+                               Text="2) Ma’lumotlar va maxfiylik"/>
+
+                    <TextBlock Foreground="#AFC0FF"
+                               TextWrapping="Wrap"
+                               Text="Tizimda buyurtmalar, telefon raqamlari, vaqt belgilari va xizmat jarayoniga tegishli ma’lumotlar saqlanishi mumkin. Siz ushbu ma’lumotlar xizmat ko‘rsatishni amalga oshirish, hisobot va statistika yuritish hamda texnik qo‘llab-quvvatlash maqsadida qayta ishlanishiga rozilik bildirasiz. FastDesk ma’lumotlarni ruxsatsiz shaxslardan himoya qilish uchun amaliy xavfsizlik choralarini qo‘llaydi, biroq foydalanuvchi qurilmasi, parol yoki admin kirish ma’lumotlarini himoya qilish mas’uliyati ham foydalanuvchining zimmasida bo‘ladi." />
+
+                    <TextBlock Margin="0,14,0,6"
+                               FontWeight="SemiBold"
+                               Foreground="#EAF0FF"
+                               Text="3) Hisob va xavfsizlik"/>
+
+                    <TextBlock Foreground="#AFC0FF"
+                               TextWrapping="Wrap"
+                               Text="Admin paroli va kirish ma’lumotlarini uchinchi shaxslarga bermang. Shubhali kirishlar yoki ruxsatsiz amallar aniqlansa, darhol parolni almashtiring va qo‘llab-quvvatlashga murojaat qiling. Foydalanuvchi qurilmasida (kompyuter/Windows) o‘zgarishlar, tizimni qayta o‘rnatish yoki profil almashish ayrim funksiyalarga ta’sir qilishi mumkin." />
+
+                    <TextBlock Margin="0,14,0,6"
+                               FontWeight="SemiBold"
+                               Foreground="#EAF0FF"
+                               Text="4) Litsenziya va rejimlar"/>
+
+                    <TextBlock Foreground="#AFC0FF"
+                               TextWrapping="Wrap"
+                               Text="FastDesk litsenziya asosida ishlaydi. Litsenziya muddati tugagan taqdirda tizim read-only rejimga o‘tishi mumkin: yangi buyurtma qabul qilish, holat o‘zgartirish va ayrim boshqaruv amallari cheklanadi, biroq avvalgi ma’lumotlarni ko‘rish imkoniyati saqlanadi. Litsenziya yangilanishi bilan tizim to‘liq rejimda davom etadi." />
+
+                    <TextBlock Margin="0,14,0,6"
+                               FontWeight="SemiBold"
+                               Foreground="#EAF0FF"
+                               Text="5) Taqiqlangan holatlar"/>
+
+                    <TextBlock Foreground="#AFC0FF"
+                               TextWrapping="Wrap"
+                               Text="Dasturdan noqonuniy foydalanish, ruxsatsiz nusxalash, teskari muhandislik (reverse engineering), aktivatsiyani chetlab o‘tish, uchinchi shaxslarga tarqatish yoki tizim xavfsizligiga zarar yetkazadigan harakatlar qat’iyan man etiladi. Bunday holatlar aniqlansa, litsenziya bekor qilinishi va xizmat ko‘rsatish to‘xtatilishi mumkin." />
+
+                    <TextBlock Margin="0,14,0,6"
+                               FontWeight="SemiBold"
+                               Foreground="#EAF0FF"
+                               Text="6) Texnik cheklovlar va javobgarlik"/>
+
+                    <TextBlock Foreground="#AFC0FF"
+                               TextWrapping="Wrap"
+                               Text="Internet, elektr ta’minoti, Telegram xizmatidagi uzilishlar yoki server/kompyuter bilan bog‘liq texnik nosozliklar sababli yuzaga keladigan vaqtinchalik muammolar uchun ishlab chiquvchi to‘liq javobgarlikni o‘z zimmasiga olmaydi. Biroq muammo yuzaga kelganda imkon qadar tezkor texnik yordam ko‘rsatiladi." />
+
+                    <TextBlock Margin="0,14,0,6"
+                               FontWeight="SemiBold"
+                               Foreground="#EAF0FF"
+                               Text="7) Shartlarning yangilanishi"/>
+
+                    <TextBlock Foreground="#AFC0FF"
+                               TextWrapping="Wrap"
+                               Text="Ushbu shartlar vaqt o‘tishi bilan yangilanishi mumkin. Muhim o‘zgarishlar bo‘lsa, tizim ichida xabarnoma yoki aloqa kanallari orqali ma’lum qilinadi. Tizimdan foydalanishni davom ettirish — yangilangan shartlarni qabul qilish hisoblanadi." />
+
+                </StackPanel>
+            </ScrollViewer>
+        </Border>
+
+        <!-- ALOQA / CONTACT -->
+        <Border Grid.Row="1"
+                Margin="0,14,0,0"
+                CornerRadius="18"
+                Background="#0F1833"
+                BorderBrush="#1C2A52"
+                BorderThickness="1"
+                Padding="14">
+            <DockPanel>
+                <TextBlock Text="Aloqa"
+                           FontWeight="SemiBold"
+                           Foreground="#EAF0FF"/>
+
+                <StackPanel DockPanel.Dock="Right"
+                            HorizontalAlignment="Right">
+                    <TextBlock Foreground="#AFC0FF"
+                               Text="📧 fastdeskuz@gmail.com"/>
+                    <TextBlock Foreground="#AFC0FF"
+                               Text="📞 +998 91 449 02 19"/>
+                   
+                </StackPanel>
+            </DockPanel>
+        </Border>
+    </Grid>
+</UserControl>

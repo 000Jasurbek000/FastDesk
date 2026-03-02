@@ -1,0 +1,145 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Fasfoodlar uchun App\\FastDeskBot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07501C76-6CA3-016C-0C44-BB7CB05054DC}|FastDeskBot\\FastDeskBot.csproj|d:\\fasfoodlar uchun app\\fastdeskbot\\fastdeskbot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07501C76-6CA3-016C-0C44-BB7CB05054DC}|FastDeskBot\\FastDeskBot.csproj|solutionrelative:fastdeskbot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07501C76-6CA3-016C-0C44-BB7CB05054DC}|FastDeskBot\\FastDeskBot.csproj|d:\\fasfoodlar uchun app\\fastdeskbot\\fastdeskbot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{07501C76-6CA3-016C-0C44-BB7CB05054DC}|FastDeskBot\\FastDeskBot.csproj|solutionrelative:fastdeskbot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07501C76-6CA3-016C-0C44-BB7CB05054DC}|FastDeskBot\\FastDeskBot.csproj|d:\\fasfoodlar uchun app\\fastdeskbot\\fastdeskbot\\repositories\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07501C76-6CA3-016C-0C44-BB7CB05054DC}|FastDeskBot\\FastDeskBot.csproj|solutionrelative:fastdeskbot\\repositories\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07501C76-6CA3-016C-0C44-BB7CB05054DC}|FastDeskBot\\FastDeskBot.csproj|d:\\fasfoodlar uchun app\\fastdeskbot\\fastdeskbot\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07501C76-6CA3-016C-0C44-BB7CB05054DC}|FastDeskBot\\FastDeskBot.csproj|solutionrelative:fastdeskbot\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07501C76-6CA3-016C-0C44-BB7CB05054DC}|FastDeskBot\\FastDeskBot.csproj|d:\\fasfoodlar uchun app\\fastdeskbot\\fastdeskbot\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07501C76-6CA3-016C-0C44-BB7CB05054DC}|FastDeskBot\\FastDeskBot.csproj|solutionrelative:fastdeskbot\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07501C76-6CA3-016C-0C44-BB7CB05054DC}|FastDeskBot\\FastDeskBot.csproj|d:\\fasfoodlar uchun app\\fastdeskbot\\fastdeskbot\\repositories\\caferepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07501C76-6CA3-016C-0C44-BB7CB05054DC}|FastDeskBot\\FastDeskBot.csproj|solutionrelative:fastdeskbot\\repositories\\caferepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07501C76-6CA3-016C-0C44-BB7CB05054DC}|FastDeskBot\\FastDeskBot.csproj|d:\\fasfoodlar uchun app\\fastdeskbot\\fastdeskbot\\repositories\\settingsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07501C76-6CA3-016C-0C44-BB7CB05054DC}|FastDeskBot\\FastDeskBot.csproj|solutionrelative:fastdeskbot\\repositories\\settingsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "D:\\Fasfoodlar uchun App\\FastDeskBot\\FastDeskBot\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "FastDeskBot\\Repositories\\OrderRepository.cs",
+              "ToolTip": "D:\\Fasfoodlar uchun App\\FastDeskBot\\FastDeskBot\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "FastDeskBot\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T20:40:56.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientRepository.cs",
+              "DocumentMoniker": "D:\\Fasfoodlar uchun App\\FastDeskBot\\FastDeskBot\\Repositories\\ClientRepository.cs",
+              "RelativeDocumentMoniker": "FastDeskBot\\Repositories\\ClientRepository.cs",
+              "ToolTip": "D:\\Fasfoodlar uchun App\\FastDeskBot\\FastDeskBot\\Repositories\\ClientRepository.cs",
+              "RelativeToolTip": "FastDeskBot\\Repositories\\ClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T20:40:37.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CafeRepository.cs",
+              "DocumentMoniker": "D:\\Fasfoodlar uchun App\\FastDeskBot\\FastDeskBot\\Repositories\\CafeRepository.cs",
+              "RelativeDocumentMoniker": "FastDeskBot\\Repositories\\CafeRepository.cs",
+              "ToolTip": "D:\\Fasfoodlar uchun App\\FastDeskBot\\FastDeskBot\\Repositories\\CafeRepository.cs",
+              "RelativeToolTip": "FastDeskBot\\Repositories\\CafeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T20:39:56.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SettingsRepository.cs",
+              "DocumentMoniker": "D:\\Fasfoodlar uchun App\\FastDeskBot\\FastDeskBot\\Repositories\\SettingsRepository.cs",
+              "RelativeDocumentMoniker": "FastDeskBot\\Repositories\\SettingsRepository.cs",
+              "ToolTip": "D:\\Fasfoodlar uchun App\\FastDeskBot\\FastDeskBot\\Repositories\\SettingsRepository.cs",
+              "RelativeToolTip": "FastDeskBot\\Repositories\\SettingsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T20:39:33.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Db.cs",
+              "DocumentMoniker": "D:\\Fasfoodlar uchun App\\FastDeskBot\\FastDeskBot\\Repositories\\Db.cs",
+              "RelativeDocumentMoniker": "FastDeskBot\\Repositories\\Db.cs",
+              "ToolTip": "D:\\Fasfoodlar uchun App\\FastDeskBot\\FastDeskBot\\Repositories\\Db.cs",
+              "RelativeToolTip": "FastDeskBot\\Repositories\\Db.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T20:38:51.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Fasfoodlar uchun App\\FastDeskBot\\FastDeskBot\\appsettings.json",
+              "RelativeDocumentMoniker": "FastDeskBot\\appsettings.json",
+              "ToolTip": "D:\\Fasfoodlar uchun App\\FastDeskBot\\FastDeskBot\\appsettings.json",
+              "RelativeToolTip": "FastDeskBot\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-03T20:36:58.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Fasfoodlar uchun App\\FastDeskBot\\FastDeskBot\\Program.cs",
+              "RelativeDocumentMoniker": "FastDeskBot\\Program.cs",
+              "ToolTip": "D:\\Fasfoodlar uchun App\\FastDeskBot\\FastDeskBot\\Program.cs",
+              "RelativeToolTip": "FastDeskBot\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwEoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T20:27:40.724Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+﻿<UserControl x:Class="FastDesk.Views.BotView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="Transparent">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Title -->
+        <StackPanel>
+            <TextBlock Text="Fastfood ulash (Cafe Code)"
+                       FontSize="18"
+                       FontWeight="Bold"
+                       Foreground="#EAF0FF"/>
+            <TextBlock Text="Filial uchun noyob Cafe Code kiriting."
+                       Margin="0,4,0,0"
+                       Foreground="#AFC0FF"
+                       TextWrapping="Wrap"/>
+        </StackPanel>
+
+        <!-- Card -->
+        <Border Grid.Row="1"
+                Margin="0,16,0,0"
+                CornerRadius="18"
+                Background="#0F1833"
+                BorderBrush="#1C2A52"
+                BorderThickness="1"
+                Padding="18">
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <TextBlock Text="Sozlamalar"
+                           FontWeight="SemiBold"
+                           Foreground="#EAF0FF"/>
+
+                <!-- CafeCode -->
+                <StackPanel Grid.Row="1" Margin="0,12,0,0">
+                    <TextBlock Text="Cafe Code (filial kodi misol: orzu_15)"
+                               Foreground="#AFC0FF"/>
+                    <TextBox x:Name="CafeIdBox"
+                             Margin="0,8,0,0"
+                             Height="44"
+                             Padding="12,10"
+                             Background="#101A33"
+                             Foreground="#EAF0FF"
+                             BorderBrush="#22345F"
+                             BorderThickness="1"
+                             ToolTip="Misol: orzu_15 (lotin harflar, raqam va _ tavsiya qilinadi)"
+                             TextChanged="CafeIdBox_TextChanged"/>
+                </StackPanel>
+
+                <!-- Start link label -->
+                <StackPanel Grid.Row="2" Margin="0,14,0,0">
+                    <TextBlock Text="Mijoz uchun /start havola"
+                               Foreground="#AFC0FF"/>
+                    <Border Margin="0,8,0,0"
+                            CornerRadius="12"
+                            Background="#101A33"
+                            BorderBrush="#22345F"
+                            BorderThickness="1"
+                            Padding="12,10">
+                        <TextBlock x:Name="StartLinkText"
+                                   Foreground="#EAF0FF"
+                                   TextWrapping="Wrap"
+                                   Text="https://t.me/fastdeskuzbot?start="/>
+                    </Border>
+
+                    <TextBlock x:Name="SavedHintText"
+                               Margin="0,8,0,0"
+                               Foreground="#7F93D6"
+                               TextWrapping="Wrap"
+                               Text="Saqlangandan so‘ng shu havolani QR qilib chiqarib, mijozlarga ulashing."/>
+                </StackPanel>
+
+                <!-- Actions -->
+                <DockPanel Grid.Row="3" Margin="0,16,0,0" LastChildFill="False">
+                    <TextBlock x:Name="StatusText"
+                               VerticalAlignment="Center"
+                               Foreground="#AFC0FF"
+                               Text="Holat: Cafe Code kiritilmagan"/>
+
+                    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+
+                        <Button Content="Nusxa olish"
+                                Margin="0,0,10,0"
+                                Height="38"
+                                Padding="14,0"
+                                Background="#162449"
+                                Foreground="#D7E0FF"
+                                BorderThickness="0"
+                                Cursor="Hand"
+                                Click="Copy_Click"/>
+
+                        <Button Content="Tozalash"
+                                Margin="0,0,10,0"
+                                Height="38"
+                                Padding="14,0"
+                                Background="#162449"
+                                Foreground="#D7E0FF"
+                                BorderThickness="0"
+                                Cursor="Hand"
+                                Click="Clear_Click"/>
+
+                        <!-- ✅ UZISH -->
+                        <Button Content="Uzish"
+                                Margin="0,0,10,0"
+                                Height="38"
+                                Padding="16,0"
+                                Background="#3A1A2A"
+                                Foreground="#FFE8E8"
+                                BorderThickness="0"
+                                Cursor="Hand"
+                                Click="Disconnect_Click"/>
+
+                        <Button Content="Saqlash"
+                                Height="38"
+                                Padding="16,0"
+                                Background="#7C5CFF"
+                                Foreground="#071026"
+                                BorderThickness="0"
+                                Cursor="Hand"
+                                Click="Save_Click"/>
+                    </StackPanel>
+
+                </DockPanel>
+            </Grid>
+        </Border>
+
+        <!-- Hint -->
+        <Border Grid.Row="2"
+                Margin="0,14,0,0"
+                CornerRadius="18"
+                Background="#0F1833"
+                BorderBrush="#1C2A52"
+                BorderThickness="1"
+                Padding="14">
+            <StackPanel>
+                <TextBlock Text="Eslatma"
+                           FontWeight="SemiBold"
+                           Foreground="#EAF0FF"/>
+                <TextBlock Margin="0,6,0,0"
+                           Foreground="#AFC0FF"
+                           TextWrapping="Wrap"
+                           Text="Mijoz shu havola yoki QR orqali botga kiradi. Bu kod orqali sizning restoran bilan bot bog'lanadi."/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>
